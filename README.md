@@ -1,6 +1,6 @@
 # Hey, I'm Anushika!🙋‍♀️
 
-**Data Analytics | · Data Science · Python · SQL  · Power BI · Advanced Excel · Tableau 
+**Data Analytics | · Data Science · AI  · Python · SQL  · Power BI · Advanced Excel · Tableau 
 📊 Passionate about turning raw data into actionable insights
 📍 Bhopal, India
 
