@@ -46,14 +46,6 @@ I am a Computer Science Engineering graduate with a strong passion for digging i
 
 ## 📂 Featured Projects
 
-### 🌐 Full Stack Project (Add Your Project Name)
-`React.js · Node.js · Express.js · PostgreSQL / MongoDB · REST API`
-
-- Built a full stack web application with a responsive frontend and a RESTful backend
-- Designed database schema and implemented CRUD operations with secure API endpoints
-- Integrated data visualizations/analytics into the web interface
-- 🔗 [Live Demo](#) | [GitHub Repo](#)
-
 ### 📊 Vendor Performance Analysis Dashboard
 `Python (Pandas) · SQL · Power BI`
 
